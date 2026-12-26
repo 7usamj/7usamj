@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Husam Aljabooli" width="560" />
+  <img src="./assets/banner.png" alt="Husam Aljabooli" width="560" />
 </p>
 
 <h1 align="center">Husam Aljabooli</h1>
