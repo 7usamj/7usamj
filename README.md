@@ -92,7 +92,7 @@ I work on digital content and visual materials, combining design tools with a fo
 <p align="left">
   <a href="https://github.com/7usamj">GitHub</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/7husam-j-a85a70427">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/husam-aljabooli/">LinkedIn</a>
 </p>
 
 ---
